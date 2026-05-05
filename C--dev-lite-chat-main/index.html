@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LunaLobby Lite · AI 캐릭터 채팅의 미래</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Inter:wght@400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/site.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="shell">
+            <div class="topbar-content" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                <a class="brand" href="index.html">LunaLobby <span style="color: var(--primary); margin-left: 4px;">Lite</span></a>
+                <nav class="menu">
+                    <a href="index.html" class="active">홈</a>
+                    <a href="lobby.html">로비</a>
+                    <a href="notice.html">공지사항</a>
+                    <a href="ranking.html">랭킹</a>
+                    <a href="mypage.html">마이페이지</a>
+                    <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.2rem; margin-left: 1rem;">로그인</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="shell" style="padding-bottom: 8rem;">
+        <!-- 메인 포털 섹션 -->
+        <section class="portal-container">
+            <div class="badge floating" style="margin-bottom: 1.5rem;">The Next Gen AI Platform</div>
+            <h1 class="hero-title">Welcome to <span class="accent-text">LunaLobby Lite</span></h1>
+            <p class="muted mt-1">상상 그 이상의 대화, 당신만의 특별한 세계가 여기서 시작됩니다.</p>
+
+            <div class="portal-grid">
+                <a href="lobby.html" class="portal-card">
+                    <div class="portal-icon">🎭</div>
+                    <h3>캐릭터 로비</h3>
+                    <p>지금 바로 대화 시작</p>
+                </a>
+                <a href="notice.html" class="portal-card">
+                    <div class="portal-icon">📢</div>
+                    <h3>새로운 소식</h3>
+                    <p>시스템 공지 확인</p>
+                </a>
+                <a href="ranking.html" class="portal-card">
+                    <div class="portal-icon">🏆</div>
+                    <h3>명예의 전당</h3>
+                    <p>인기 랭킹 및 통계</p>
+                </a>
+                <a href="create.html" class="portal-card">
+                    <div class="portal-icon">✍️</div>
+                    <h3>캐릭터 제작</h3>
+                    <p>나만의 페르소나</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 실시간 제작 캐릭터 -->
+        <section>
+            <div class="section-header">
+                <div>
+                    <div class="badge" style="background: var(--danger); color: #fff; margin-bottom: 0.5rem;">LIVE</div>
+                    <h2>실시간 제작 캐릭터</h2>
+                </div>
+                <a href="lobby.html" class="muted" style="text-decoration: none;">전체 보기 →</a>
+            </div>
+            <div class="realtime-grid">
+                <div class="mini-card">
+                    <img src="assets/images/luna_witch.png" class="mini-card-img" alt="Luna">
+                    <div class="mini-card-info">
+                        <h4>달빛 아래의 루나</h4>
+                        <p>방금 생성됨 · 🧙‍♀️ 판타지</p>
+                    </div>
+                </div>
+                <div class="mini-card">
+                    <img src="assets/images/nova.png" class="mini-card-img" alt="Nova">
+                    <div class="mini-card-info">
+                        <h4>사이버네틱 노바</h4>
+                        <p>2분 전 생성 · 🚀 SF</p>
+                    </div>
+                </div>
+                <div class="mini-card">
+                    <img src="assets/images/hero_main.png" class="mini-card-img" alt="Hero">
+                    <div class="mini-card-info">
+                        <h4>미지의 탐험가</h4>
+                        <p>5분 전 생성 · 🧭 모험</p>
+                    </div>
+                </div>
+                <div class="mini-card">
+                    <div style="width: 100%; height: 240px; background: var(--bg-soft); display: flex; align-items: center; justify-content: center; font-size: 2rem;">👤</div>
+                    <div class="mini-card-info">
+                        <h4>기억을 잃은 소녀</h4>
+                        <p>12분 전 생성 · 📖 스토리</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 랭킹 섹션 -->
+        <section>
+            <div class="section-header">
+                <h2>실시간 랭킹</h2>
+                <div style="display: flex; gap: 0.5rem;">
+                    <span class="badge" style="background: var(--primary); color: #fff;">인기순</span>
+                    <span class="badge">이미지순</span>
+                </div>
+            </div>
+            <div class="ranking-container">
+                <!-- 인기 랭킹 -->
+                <div class="ranking-list">
+                    <h3 style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">🔥 인기 캐릭터 랭킹</h3>
+                    <div class="ranking-item">
+                        <div class="rank-number rank-1">1</div>
+                        <img src="assets/images/luna_witch.png" class="rank-avatar">
+                        <div class="rank-info">
+                            <h4>루나 위치</h4>
+                            <p>누적 메시지 12.4k · 활동 중</p>
+                        </div>
+                    </div>
+                    <div class="ranking-item">
+                        <div class="rank-number rank-2">2</div>
+                        <img src="assets/images/nova.png" class="rank-avatar">
+                        <div class="rank-info">
+                            <h4>노바</h4>
+                            <p>누적 메시지 8.9k · 활동 중</p>
+                        </div>
+                    </div>
+                    <div class="ranking-item">
+                        <div class="rank-number rank-3">3</div>
+                        <div style="width: 45px; height: 45px; background: var(--bg-soft); border-radius: 10px; display: flex; align-items: center; justify-content: center;">👤</div>
+                        <div class="rank-info">
+                            <h4>스타게이저</h4>
+                            <p>누적 메시지 5.2k · 대기 중</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 이미지 랭킹 -->
+                <div class="ranking-list">
+                    <h3 style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">🖼️ 이미지 랭킹</h3>
+                    <div class="ranking-item">
+                        <div class="rank-number rank-1">1</div>
+                        <img src="assets/images/nova.png" class="rank-avatar">
+                        <div class="rank-info">
+                            <h4>노바 (Cyber Edition)</h4>
+                            <p>추천수 2,451 · 프리미엄</p>
+                        </div>
+                    </div>
+                    <div class="ranking-item">
+                        <div class="rank-number rank-2">2</div>
+                        <img src="assets/images/luna_witch.png" class="rank-avatar">
+                        <div class="rank-info">
+                            <h4>루나 (Moonlight)</h4>
+                            <p>추천수 1,982 · 일반</p>
+                        </div>
+                    </div>
+                    <div class="ranking-item">
+                        <div class="rank-number rank-3">3</div>
+                        <img src="assets/images/hero_main.png" class="rank-avatar">
+                        <div class="rank-info">
+                            <h4>익스플로러</h4>
+                            <p>추천수 1,240 · 일반</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 대표 작품 섹션 -->
+        <section>
+            <div class="section-header">
+                <h2>대표 작품</h2>
+            </div>
+            <div class="featured-banner" style="background-image: url('assets/images/hero_main.png');">
+                <div class="featured-content">
+                    <div class="badge" style="background: var(--gold); color: #fff; margin-bottom: 1rem;">EDITOR'S PICK</div>
+                    <h2 style="font-size: 3rem; margin-bottom: 1rem; line-height: 1.1;">미지의 세계로 떠나는<br>가장 완벽한 가이드</h2>
+                    <p class="muted" style="font-size: 1.1rem; margin-bottom: 2rem; max-width: 500px;">
+                        단순한 대화를 넘어, 수천 가지의 선택지가 만들어내는 당신만의 특별한 서사를 경험해 보세요.
+                    </p>
+                    <a href="lobby.html" class="btn btn-primary" style="padding: 1rem 2.5rem; font-size: 1.1rem;">지금 시작하기</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer shell" style="padding-top: 4rem; border-top: 1px solid var(--panel-border);">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <p>© <span id="year"></span> LunaLobby Lite. All Rights Reserved.</p>
+            <div style="display: flex; gap: 1.5rem;">
+                <a href="#" class="muted" style="text-decoration: none; font-size: 0.9rem;">이용약관</a>
+                <a href="#" class="muted" style="text-decoration: none; font-size: 0.9rem;">개인정보처리방침</a>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/site.js" defer></script>
+</body>
+
+</html>

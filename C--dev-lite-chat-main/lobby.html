@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>캐릭터 로비 · LunaLobby</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Inter:wght@400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <style>
+        .lobby-content {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .filter-bar {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            align-items: center;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 10px var(--success);
+        }
+
+        @media (max-width: 1024px) {
+            .lobby-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="shell">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                <a class="brand" href="index.html">LunaLobby</a>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <a href="create.html" class="muted"
+                        style="text-decoration: none; font-size: 0.9rem; font-weight: 600;">캐릭터 제작</a>
+                    <a href="mypage.html" class="btn btn-primary"
+                        style="padding: 0.5rem 1.2rem; font-size: 0.85rem;">마이페이지</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="page shell">
+        <section class="hero" style="padding: 3rem 0; text-align: left;">
+            <div class="badge" style="margin-bottom: 1rem;">Explore Multi-Verse</div>
+            <h1>당신을 기다리는 <span style="color: var(--primary);">운명의 파트너</span></h1>
+        </section>
+
+        <div class="filter-bar">
+            <input type="text" id="searchInput" class="field" placeholder="캐릭터명 또는 태그 검색..." style="flex: 1;">
+            <option value="all">전체 장르</option>
+            <option value="fantasy">판타지</option>
+            <option value="cyberpunk">SF/사이버펑크</option>
+            <option value="modern">현대물</option>
+            </select>
+        </div>
+
+        <div class="lobby-content">
+            <!-- 메인 로비 그리드 -->
+            <section>
+                <div id="characterList" class="character-grid" style="margin-top: 0;">
+                    <!-- JS에서 동적으로 렌더링됩니다 -->
+                </div>
+            </section>
+
+            <!-- 우측 사이드바: 실시간 활동 -->
+            <aside>
+                <div class="panel" style="position: sticky; top: 6rem;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 1.5rem;">실시간 활동 피드</h3>
+                    <div style="display: grid; gap: 1.2rem;">
+                        <div style="font-size: 0.9rem;">
+                            <p><span style="color: var(--primary); font-weight: 700;">Admin</span>님이 공지사항을 등록했습니다.</p>
+                            <span class="muted" style="font-size: 0.75rem;">방금 전</span>
+                        </div>
+                        <div style="font-size: 0.9rem; border-top: 1px solid var(--panel-border); padding-top: 1rem;">
+                            <p><span style="color: var(--accent); font-weight: 700;">유저1</span>님이 루나 위치와 대화 중입니다.</p>
+                            <span class="muted" style="font-size: 0.75rem;">2분 전</span>
+                        </div>
+                        <div style="font-size: 0.9rem; border-top: 1px solid var(--panel-border); padding-top: 1rem;">
+                            <p><span style="color: var(--gold); font-weight: 700;">Nova</span>님이 랭킹 1위에 등극했습니다!</p>
+                            <span class="muted" style="font-size: 0.75rem;">5분 전</span>
+                        </div>
+                    </div>
+                    <button class="sidebar-btn" style="width: 100%; margin-top: 2rem; text-align: center;">전체 피드
+                        보기</button>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer shell">
+        <p>© <span id="year"></span> LunaLobby. All Rights Reserved.</p>
+    </footer>
+    <script src="assets/site.js" defer></script>
+    <script src="assets/lobby.js" defer></script>
+</body>
+
+</html>
